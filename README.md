@@ -2,7 +2,7 @@
 
 # 👋 Hey, I'm Vaishnavi Putta
 
-### 🚀 Software Engineer · Full-Stack Developer
+### 🚀 MSc Computer Science
 
 *"Turning real-world workflows into clean, reliable software."*
 
